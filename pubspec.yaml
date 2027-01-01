@@ -15,12 +15,12 @@ dependencies:
     git:
       url: https://github.com/Sideband34/Sideband-protocol.git
       ref: main
-  flutter_riverpod: ^3.4.3
+  flutter_riverpod: ^3.5.0
   flutter_secure_storage: ^11.2.0
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   # BLE central/peripheral (BSD-3). Pinned: adapter is untested on hardware.
   universal_ble: 3.1.2
-  go_router: ^18.1.2
+  go_router: ^18.2.1
   # Soroban client for real channel actions (MIT). Pinned: only exercised against Testnet.
   stellar_flutter_sdk: 3.10.0
 
